@@ -114,7 +114,11 @@ if($_SESSION["perfil"] == "Especial"){
 
                   $respuestaCliente = ControladorClientes::ctrMostrarClientes($itemCliente, $valorCliente);
 
-                  echo '<td>'.$respuestaCliente["nombre"].'</td>';
+                 if ($respuestaCliente && is_array($respuestaCliente)) {
+    echo '<td>'.$respuestaCliente["nombre"].'</td>';
+} else {
+    echo '<td><em>Cliente no encontrado</em></td>';
+}
 
                   $itemUsuario = "id";
                   $valorUsuario = $value["id_vendedor"];

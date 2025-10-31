@@ -58,17 +58,7 @@
 				</a>
 
 			</li>
-			<li>
-
-				<a href="empleados">
-
-					<i class="fa fa-users"></i>
-					<span>Empleados</span>
-
-				</a>
-
-			</li>
-
+			
 
 			<li class="treeview">
 

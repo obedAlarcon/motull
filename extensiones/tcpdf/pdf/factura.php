@@ -64,7 +64,7 @@ $bloque1 = <<<EOF
 		
 		<tr>
 			
-			<td style="width:150px"><img src="images/motul2.png"></td>
+			
 
 			<td style="background-color:white; width:140px">
 				
@@ -122,9 +122,16 @@ $bloque2 = <<<EOF
 	
 		<tr>
 		
-			<td style="border: 1px solid #666; background-color:white; width:390px">
+			<td style="border: 1px solid #666; background-color:white; width:200px">
 
 				Cliente: $respuestaCliente[nombre]
+
+			</td>
+
+
+			<td style="border: 1px solid #666; background-color:white; width:190px">
+
+			Documento: $respuestaCliente[documento]
 
 			</td>
 

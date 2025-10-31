@@ -138,7 +138,7 @@ CUERPO DOCUMENTO
          $_GET["ruta"] == "categorias" ||
          $_GET["ruta"] == "productos" ||
          $_GET["ruta"] == "clientes" ||
-          $_GET["ruta"] == "empleados" ||
+       
           
           
          $_GET["ruta"] == "ventas" ||
@@ -183,7 +183,7 @@ CUERPO DOCUMENTO
 <script src="vistas/js/categorias.js"></script>
 <script src="vistas/js/productos.js"></script>
 <script src="vistas/js/clientes.js"></script>
-<script src="vistas/js/empleados.js"></script>
+
 
 <script src="vistas/js/ventas.js"></script>
 <script src="vistas/js/reportes.js"></script>
